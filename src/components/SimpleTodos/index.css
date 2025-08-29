@@ -1,0 +1,19 @@
+/* Write your CSS here */
+.container {
+  background-color: #ffc2a0;
+  min-height: 100vh;
+  padding: 3vh;
+}
+
+.sm-container {
+  border-radius: 15px;
+  background-color: white;
+  margin: 1vh;
+  padding: 2vh;
+}
+.heading {
+  color: #ff8542;
+  font-size: 36px;
+  text-align: center;
+  padding: 2vh;
+}
